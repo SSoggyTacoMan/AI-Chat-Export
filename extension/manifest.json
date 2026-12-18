@@ -43,6 +43,9 @@
                 "https://www.google.com/*"
             ],
             "js": [
+                "vendor/sentry.bundle.tracing.min.js",
+                "sentry-config.js",
+                "sentry-init.js",
                 "content/loader.js"
             ]
         }
